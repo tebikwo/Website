@@ -1,0 +1,83 @@
+---
+title: "Projects"
+---
+
+<div class="projects-page">
+
+<div class="page-intro">
+This page is structured to support different project formats, including dashboards, embedded reports, StoryMaps, policy work, and applied academic projects.
+</div>
+
+## Human Papillomavirus (HPV) Vaccination Dashboard
+
+**Type:** Dashboard / Public Health Surveillance  
+**Tools:** R, HTML widget, NIS-Teen data  
+**Focus:** Vaccination uptake, disparities, and state-level comparison
+
+This project examines HPV vaccination uptake among U.S. adolescents using the 2024 NIS-Teen public-use dataset with provider-verified vaccination records. The dashboard highlights where HPV vaccine initiation and CDC-defined up-to-date coverage remain low across states, race and ethnicity groups, parental education levels, and income groups. It also highlights stronger-performing states to support policy and research on increasing uptake.
+
+<iframe
+  src="HPV_dashboard-static.html"
+  width="100%" 
+  height="920"
+  frameborder="0" 
+  allowfullscreen>
+</iframe>
+
+<p><a class="site-link-strong" href="HPV_dashboard-static.html">Open the HPV dashboard directly</a></p>
+
+## World Literacy and Education
+
+**Type:** Exploratory Analysis / Embedded HTML Report  
+**Tools:** R Markdown, World Bank EdStats  
+**Focus:** Global education trends and comparative indicators
+
+This project uses the World Bank Education Statistics dataset, which includes data from 202 countries globally. The dataset focuses on enrollment, completion, unemployment, and spending indicators, making it useful for exploring how education systems differ across regions and over time.
+
+I chose this dataset because it offers a broad view of global education performance and helps show how early educational outcomes can relate to later attainment and workforce readiness across countries.
+
+<iframe 
+  src="Ed_stats_summary.html"
+  width="100%" 
+  height="850"
+  frameborder="0" 
+  allowfullscreen>
+</iframe>
+
+## Mapping Harm: Pollution, Health and Child Education in Georgia
+
+**Type:** GIS / StoryMap / Environmental Health  
+**Tools:** ArcGIS, StoryMaps, GEEARS, EPA data  
+**Focus:** Environmental burdens, child health, and education outcomes
+
+This project builds off the worldwide education work and focuses on environmental health burdens associated with lower literacy rates in Georgia. The data was sourced from GEEARS, the Environmental Protection Agency, and related public health sources. The project highlights higher-burden areas where advocacy and intervention may be especially important.
+
+I developed a public-facing StoryMap that integrates asthma prevalence, particulate matter exposure, toxic release inventory data, and educational indicators. The visualization helps highlight relationships between environmental exposures and population-level health and education outcomes to support environmental justice initiatives.
+
+<p><a class="site-link-strong" href="https://storymaps.arcgis.com/stories/137cced739324d1f9f7b211905d9840b" target="_blank" rel="noopener noreferrer">Open the ArcGIS StoryMap in a new tab</a></p>
+
+## Program Proposals
+
+::::: {.proposal-grid}
+::: {.proposal-card}
+<p class="eyebrow">Proposal</p>
+
+### Don’t Wait, Vaccinate
+
+Proposal presentation focused on vaccination communication, outreach, and program strategy.
+
+<a class="site-link-strong" href="files/dont-wait-vaccinate-presentation.pdf" target="_blank" rel="noopener noreferrer">Open proposal</a>
+:::
+
+::: {.proposal-card}
+<p class="eyebrow">Proposal</p>
+
+### The Healthy HABITs Program
+
+Program proposal document focused on healthy habits and behavior-centered intervention planning.
+
+<a class="site-link-strong" href="files/healthy-habits-program.pdf" target="_blank" rel="noopener noreferrer">Open proposal</a>
+:::
+:::::
+
+</div>

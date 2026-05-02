@@ -1,0 +1,95 @@
+---
+title: "Resume"
+---
+
+<div class="resume-header">
+  <p class="eyebrow">Resume</p>
+  <h1 class="hero-name">Treasure Ebikwo</h1>
+  <p class="resume-contact">Atlanta, GA | <a href="mailto:treasure.ebikwo@gmail.com">treasure.ebikwo@gmail.com</a> | +1-317-457-0434 | <a href="https://www.linkedin.com/in/treasure-ebikwo-b088a8219">LinkedIn</a></p>
+  <p><a class="site-button" href="files/26_Ebikwo_Resume.pdf">Download PDF Resume</a></p>
+</div>
+
+<div class="resume-page">
+
+## Education
+
+**Emory University – Rollins School of Public Health**, Atlanta, GA  
+**Master of Public Health (MPH)**, Behavioral, Health, & Education Sciences — *Expected May 2026*  
+**Data Science Certificate** — *Expected May 2026*
+
+**University of Kentucky**, Lexington, KY  
+**Bachelor of Arts in Health, Society and Populations** — December 2023
+
+## Professional Experience
+
+**Data and Evaluation Consultant**  
+*Plan A*, Remote  
+*April 2026- June 2026 (Contract)*
+
+- Integrated and curated multi-state maternal and women’s health data from survey, administrative, programmatic, and Electronic Medical Records (EMR) sources to track HPV vaccination uptake for over 500 individuals.
+- Developed interactive dashboards in R for the Healthy Start program to visualize key maternal health metrics and HPV uptake trends, enabling stakeholders to monitor performance and drive evidence-based decision-making across multiple states.
+- Conducted rigorous data quality assurance and validation on diverse datasets including EMR records, improving accuracy and reliability of maternal health indicators for program monitoring, evaluation, and advocacy.
+
+**Data and Policy Consultant**  
+*Tennessee Department of Health (TDH)*, Nashville, TN  
+*August 2025 – December 2025*
+
+- Supported applied program evaluation and data-driven consulting for state-level public health initiatives, focusing on environmental health and health equity.
+- Designed return-on-investment (ROI) analyses and data visualizations to support funding proposals and decision-making.
+- Translated quantitative findings into dashboards, briefing materials, and actionable insights for leadership and external partners.
+- Collaborated with multidisciplinary teams on evaluation outputs aligned with program capacity and policy goals.
+
+**Program Management Intern – CHESS Team**  
+*Emory University*, Atlanta, GA  
+*October 2024 – Present*
+
+- Contributed to program evaluation and implementation for HPV prevention initiatives among women in low- and middle-income countries.
+- Managed and cleaned participant-level data (1,500+ records) in REDCap, ensuring data accuracy, completeness, version control, and data quality across multiple sites.
+- Improved data completeness by 60% by year 2 of implementation.
+- Supported continuity tracking, follow-up documentation, data reporting workflows, and technical assistance.
+- Drafted grant proposals, progress reports, and stakeholder materials.
+
+**Graduate Research Assistant – CSPI Dollar Store Regulation Project**  
+*Emory University*, Atlanta, GA  
+*August 2024 – March 2025*
+
+- Conducted qualitative analysis through interviews and literature synthesis on food access policy and health outcomes.
+- Transcribed and coded qualitative data to identify themes for equity-focused policy evaluation.
+- Supported development of policy-relevant findings and recommendations.
+
+**Environmental Health Analyst**  
+*Science for Georgia*, Atlanta, GA  
+*May 2025 – August 2025*
+
+- Developed GIS StoryMap integrating asthma prevalence, particulate matter exposure, toxic release data, and educational indicators using ArcGIS and ESRI tools.
+- Examined relationships between environmental exposures and population-level outcomes to support environmental justice and public health initiatives.
+- Translated analytic findings into public-facing narratives and visualizations.
+
+**Program Coordination Assistant – CHANGE Team**  
+*University of Kentucky College of Nursing*, Lexington, KY  
+*September 2023 – September 2024*
+
+- Managed and cleaned multi-site research data in REDCap for cardiovascular and behavioral health indicators.
+- Conducted quantitative analyses using statistical software to evaluate health behavior interventions.
+- Supported data documentation, regulatory compliance, and collaborative interpretation of findings for manuscripts.
+
+**SPARK Fellow, Health Equity Research Program**  
+*University of Kentucky*, Lexington, KY  
+*January 2022 – April 2023*
+
+- Designed and led an IRB-approved independent study on illness experiences of Black women with uterine fibroids using mixed-methods analysis.
+- Developed research questions, data collection instruments, and analytic plans grounded in health equity frameworks.
+- Analyzed quantitative and qualitative data using SPSS and synthesized results into written and visual products.
+
+## Technical Skills
+
+**Programming & Statistical Analysis:** R, SAS, SPSS, SQL  
+**Data Management & Databases:** REDCap, Excel, PowerBI, Tableau, Qualtrics, EPIC, EHR Systems  
+**Visualization:** ArcGIS, ESRI StoryMaps, dashboards  
+**Evaluation & Research:** Program evaluation, quantitative & qualitative analysis, mixed-methods, logic models, IRB compliance, grant writing, data quality review, public health surveillance  
+
+## Research and Professional Interests
+
+Applied program evaluation, public health informatics, environmental health data systems, disease prevention, equity-centered evaluation, data analysis for policy decision-making, maternal and infant health surveillance.
+
+</div>

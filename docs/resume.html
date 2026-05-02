@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>Resume</title>
+
+<script src="site_libs/header-attrs-2.29/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/flatly.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<link href="site_libs/highlightjs-9.12.0/textmate.css" rel="stylesheet" />
+<script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
+<link href="site_libs/font-awesome-6.5.2/css/all.min.css" rel="stylesheet" />
+<link href="site_libs/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Treasure Ebikwo's portfolio, resume, and public health data projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+<style type="text/css">code{white-space: pre;}</style>
+<script type="text/javascript">
+if (window.hljs) {
+  hljs.configure({languages: []});
+  hljs.initHighlightingOnLoad();
+  if (document.readyState && document.readyState === "complete") {
+    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
+  }
+}
+</script>
+
+
+
+
+
+
+<link rel="stylesheet" href="styles.css" type="text/css" />
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">Treasure Ebikwo</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li>
+  <a href="index.html">
+    <span class="fa fa-home"></span>
+     
+    Home
+  </a>
+</li>
+<li>
+  <a href="about.html">
+    <span class="fa fa-user"></span>
+     
+    About
+  </a>
+</li>
+<li>
+  <a href="projects.html">
+    <span class="fa fa-laptop-code"></span>
+     
+    Projects
+  </a>
+</li>
+<li>
+  <a href="resume.html">
+    <span class="fa fa-file-pdf"></span>
+     
+    Resume
+  </a>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        <li>
+  <a href="mailto:treasure.ebikwo@gmail.com">
+    <span class="fa fa-envelope"></span>
+     
+  </a>
+</li>
+<li>
+  <a href="https://www.linkedin.com/in/treasure-ebikwo-b088a8219">
+    <span class="fa fa-linkedin"></span>
+     
+  </a>
+</li>
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">Resume</h1>
+
+</div>
+
+
+<div class="resume-header">
+<p class="eyebrow">
+Resume
+</p>
+<h1 class="hero-name">
+Treasure Ebikwo
+</h1>
+<p class="resume-contact">
+Atlanta, GA |
+<a href="mailto:treasure.ebikwo@gmail.com">treasure.ebikwo@gmail.com</a>
+| +1-317-457-0434 |
+<a href="https://www.linkedin.com/in/treasure-ebikwo-b088a8219">LinkedIn</a>
+</p>
+<p>
+<a class="site-button" href="files/26_Ebikwo_Resume.pdf">Download PDF
+Resume</a>
+</p>
+</div>
+<div class="resume-page">
+<div id="education" class="section level2">
+<h2>Education</h2>
+<p><strong>Emory University – Rollins School of Public Health</strong>,
+Atlanta, GA<br />
+<strong>Master of Public Health (MPH)</strong>, Behavioral, Health,
+&amp; Education Sciences — <em>Expected May 2026</em><br />
+<strong>Data Science Certificate</strong> — <em>Expected May
+2026</em></p>
+<p><strong>University of Kentucky</strong>, Lexington, KY<br />
+<strong>Bachelor of Arts in Health, Society and Populations</strong> —
+December 2023</p>
+</div>
+<div id="professional-experience" class="section level2">
+<h2>Professional Experience</h2>
+<p><strong>Data and Evaluation Consultant</strong><br />
+<em>Plan A</em>, Remote<br />
+<em>April 2026- June 2026 (Contract)</em></p>
+<ul>
+<li>Integrated and curated multi-state maternal and women’s health data
+from survey, administrative, programmatic, and Electronic Medical
+Records (EMR) sources to track HPV vaccination uptake for over 500
+individuals.</li>
+<li>Developed interactive dashboards in R for the Healthy Start program
+to visualize key maternal health metrics and HPV uptake trends, enabling
+stakeholders to monitor performance and drive evidence-based
+decision-making across multiple states.</li>
+<li>Conducted rigorous data quality assurance and validation on diverse
+datasets including EMR records, improving accuracy and reliability of
+maternal health indicators for program monitoring, evaluation, and
+advocacy.</li>
+</ul>
+<p><strong>Data and Policy Consultant</strong><br />
+<em>Tennessee Department of Health (TDH)</em>, Nashville, TN<br />
+<em>August 2025 – December 2025</em></p>
+<ul>
+<li>Supported applied program evaluation and data-driven consulting for
+state-level public health initiatives, focusing on environmental health
+and health equity.</li>
+<li>Designed return-on-investment (ROI) analyses and data visualizations
+to support funding proposals and decision-making.</li>
+<li>Translated quantitative findings into dashboards, briefing
+materials, and actionable insights for leadership and external
+partners.</li>
+<li>Collaborated with multidisciplinary teams on evaluation outputs
+aligned with program capacity and policy goals.</li>
+</ul>
+<p><strong>Program Management Intern – CHESS Team</strong><br />
+<em>Emory University</em>, Atlanta, GA<br />
+<em>October 2024 – Present</em></p>
+<ul>
+<li>Contributed to program evaluation and implementation for HPV
+prevention initiatives among women in low- and middle-income
+countries.</li>
+<li>Managed and cleaned participant-level data (1,500+ records) in
+REDCap, ensuring data accuracy, completeness, version control, and data
+quality across multiple sites.</li>
+<li>Improved data completeness by 60% by year 2 of implementation.</li>
+<li>Supported continuity tracking, follow-up documentation, data
+reporting workflows, and technical assistance.</li>
+<li>Drafted grant proposals, progress reports, and stakeholder
+materials.</li>
+</ul>
+<p><strong>Graduate Research Assistant – CSPI Dollar Store Regulation
+Project</strong><br />
+<em>Emory University</em>, Atlanta, GA<br />
+<em>August 2024 – March 2025</em></p>
+<ul>
+<li>Conducted qualitative analysis through interviews and literature
+synthesis on food access policy and health outcomes.</li>
+<li>Transcribed and coded qualitative data to identify themes for
+equity-focused policy evaluation.</li>
+<li>Supported development of policy-relevant findings and
+recommendations.</li>
+</ul>
+<p><strong>Environmental Health Analyst</strong><br />
+<em>Science for Georgia</em>, Atlanta, GA<br />
+<em>May 2025 – August 2025</em></p>
+<ul>
+<li>Developed GIS StoryMap integrating asthma prevalence, particulate
+matter exposure, toxic release data, and educational indicators using
+ArcGIS and ESRI tools.</li>
+<li>Examined relationships between environmental exposures and
+population-level outcomes to support environmental justice and public
+health initiatives.</li>
+<li>Translated analytic findings into public-facing narratives and
+visualizations.</li>
+</ul>
+<p><strong>Program Coordination Assistant – CHANGE Team</strong><br />
+<em>University of Kentucky College of Nursing</em>, Lexington, KY<br />
+<em>September 2023 – September 2024</em></p>
+<ul>
+<li>Managed and cleaned multi-site research data in REDCap for
+cardiovascular and behavioral health indicators.</li>
+<li>Conducted quantitative analyses using statistical software to
+evaluate health behavior interventions.</li>
+<li>Supported data documentation, regulatory compliance, and
+collaborative interpretation of findings for manuscripts.</li>
+</ul>
+<p><strong>SPARK Fellow, Health Equity Research Program</strong><br />
+<em>University of Kentucky</em>, Lexington, KY<br />
+<em>January 2022 – April 2023</em></p>
+<ul>
+<li>Designed and led an IRB-approved independent study on illness
+experiences of Black women with uterine fibroids using mixed-methods
+analysis.</li>
+<li>Developed research questions, data collection instruments, and
+analytic plans grounded in health equity frameworks.</li>
+<li>Analyzed quantitative and qualitative data using SPSS and
+synthesized results into written and visual products.</li>
+</ul>
+</div>
+<div id="technical-skills" class="section level2">
+<h2>Technical Skills</h2>
+<p><strong>Programming &amp; Statistical Analysis:</strong> R, SAS,
+SPSS, SQL<br />
+<strong>Data Management &amp; Databases:</strong> REDCap, Excel,
+PowerBI, Tableau, Qualtrics, EPIC, EHR Systems<br />
+<strong>Visualization:</strong> ArcGIS, ESRI StoryMaps, dashboards<br />
+<strong>Evaluation &amp; Research:</strong> Program evaluation,
+quantitative &amp; qualitative analysis, mixed-methods, logic models,
+IRB compliance, grant writing, data quality review, public health
+surveillance</p>
+</div>
+<div id="research-and-professional-interests" class="section level2">
+<h2>Research and Professional Interests</h2>
+<p>Applied program evaluation, public health informatics, environmental
+health data systems, disease prevention, equity-centered evaluation,
+data analysis for policy decision-making, maternal and infant health
+surveillance.</p>
+</div>
+</div>
+
+
+
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

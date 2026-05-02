@@ -1,0 +1,91 @@
+---
+title: "Home"
+---
+
+::::::::::: home-page
+:::::: hero-grid
+::: hero-photo-card
+![](images/IMG_0123.JPG){.profile-photo alt="Treasure Ebikwo"}
+:::
+
+:::: hero-copy
+<p class="eyebrow">
+
+Public Health Data and Evaluation
+
+</p>
+
+<h1 class="hero-name">
+
+Treasure Ebikwo
+
+</h1>
+
+<p class="hero-lead">
+
+MPH candidate at Emory University building practical, equity-centered work across program evaluation, health policy, informatics, and applied data science.
+
+</p>
+
+<p>I use data to support public health decision-making, communicate findings clearly, and turn complex evidence into useful tools for researchers, practitioners, and community-facing teams.</p>
+
+<p>
+
+My work in public health centers women’s health and education, particularly literacy, as core public health issues. I focus on the intersection of behavioral health and education and how it shapes the way people understand, access, and act on health information.
+
+I approach community health work as more than cleaning and presenting data. Data is foundational, but it is not the end point. My work prioritizes prevention in all its facets, which in practice means engaging with implementation, interventions, and program design alongside analysis.
+
+As a result, the projects here move beyond identifying patterns to outlining what should come next. I treat that step as essential. Moving from data to action is how public health work becomes meaningful, and asking what comes after the data is how we begin to shift outcomes in a tangible way.
+
+</p>
+
+::: button-row
+<a class="site-button" href="resume.html">View resume</a> <a class="site-button site-button-secondary" href="projects.html">Browse projects</a>
+:::
+::::
+::::::
+
+:::::: project-grid
+::: content-card
+<p class="eyebrow">
+
+About
+
+</p>
+
+<h3>Background and interests</h3>
+
+<p>Learn more about my academic training, public health interests, and the kinds of questions that shape my work.</p>
+
+<a href="about.html">Visit the About page</a>
+:::
+
+::: content-card
+<p class="eyebrow">
+
+Projects
+
+</p>
+
+<h3>Research, data, and evaluation work</h3>
+
+<p>See a flexible projects section that can hold class assignments, consulting work, reports, dashboards, and future portfolio items.</p>
+
+<a href="projects.html">Explore projects</a>
+:::
+
+::: content-card
+<p class="eyebrow">
+
+Resume
+
+</p>
+
+<h3>Professional experience</h3>
+
+<p>Access a web version of my resume and download the full PDF for applications, networking, or collaboration.</p>
+
+<a href="resume.html">Open resume</a>
+:::
+::::::
+:::::::::::

@@ -1,0 +1,32 @@
+name: "personal-website"
+output_dir: docs
+exclude:
+  - "*.html"
+navbar:
+  title: "Treasure Ebikwo"
+  left:
+    - text: "Home"
+      href: index.html
+      icon: fa-home
+    - text: "About"
+      href: about.html
+      icon: fa-user
+    - text: "Projects"
+      href: projects.html
+      icon: fa-laptop-code
+    - text: "Resume"
+      href: resume.html
+      icon: fa-file-pdf
+  right:
+    - href: "mailto:treasure.ebikwo@gmail.com"
+      icon: fa-envelope
+    - href: "https://www.linkedin.com/in/treasure-ebikwo-b088a8219"
+      icon: fa-linkedin
+output:
+  html_document:
+    theme: flatly
+    highlight: textmate
+    css: styles.css
+    toc: false
+    includes:
+      in_header: header.html
