@@ -4,10 +4,6 @@ title: "About"
 
 :::::::::::: about-page
 ::::: about-hero
-::: page-intro
-I focus on how prevention, rigorous analysis, strong communication, and equity-centered program design can work together to improve public health systems.
-:::
-
 ::: about-highlight
 <p class="eyebrow">
 
@@ -16,6 +12,8 @@ How I Work
 </p>
 
 <h2>Data is most useful when it helps people decide what to do next.</h2>
+
+<p>I focus on how prevention, rigorous analysis, strong communication, and equity-centered program design can work together to improve public health systems.</p>
 
 <p>My work connects analysis, implementation, and communication so findings do not stop at observation. I am especially drawn to public health work that turns evidence into action, whether that means improving a program, supporting a policy choice, or clarifying where intervention is needed most.</p>
 :::

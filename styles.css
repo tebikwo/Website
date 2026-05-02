@@ -228,10 +228,7 @@ p {
 }
 
 .about-hero {
-  display: grid;
-  grid-template-columns: 1fr 1.1fr;
-  gap: 1.25rem;
-  align-items: stretch;
+  display: block;
   margin-bottom: 1.8rem;
 }
 
