@@ -2,8 +2,12 @@
 title: "About"
 ---
 
-:::::::::::: about-page
+::::::::::::: about-page
 ::::: about-hero
+::: page-intro
+I am a public health analyst focused on using applied analytics, program evaluation, and clear communication to support better decisions in research, policy, and practice.
+:::
+
 ::: about-highlight
 <p class="eyebrow">
 
@@ -13,49 +17,47 @@ How I Work
 
 <h2>Data is most useful when it helps people decide what to do next.</h2>
 
-<p>I focus on how prevention, rigorous analysis, strong communication, and equity-centered program design can work together to improve public health systems.</p>
-
-<p>My work connects analysis, implementation, and communication so findings do not stop at observation. I am especially drawn to public health work that turns evidence into action, whether that means improving a program, supporting a policy choice, or clarifying where intervention is needed most.</p>
+<p>My work connects data analysis, evaluation, and communication so findings do not stop at observation. I am especially drawn to analyst roles where the goal is to improve data quality, clarify program performance, identify disparities, and translate evidence into action for stakeholders.</p>
 :::
 :::::
 
 ## Background
 
-I am an MPH candidate at Emory University’s Rollins School of Public Health in Behavioral, Health, and Education Sciences, with a Data Science Certificate. My work sits at the intersection of public health research, program evaluation, health policy, and applied analytics.
+I am an MPH candidate at Emory University’s Rollins School of Public Health in Behavioral, Health, and Education Sciences, with a Data Science Certificate. My training and applied experience sit at the intersection of public health research, program evaluation, health policy, and analyst-facing data work.
 
-My experience spans quantitative and qualitative research, health equity work, data management, visualization, and stakeholder-facing communication. Across these areas, my work consistently focuses on translating data into decisions and improving how systems respond to real-world needs.I am especially interested in using data to improve programs, support policy decisions, and make public health information more actionable. I tend to approach projects by asking what decisions the data needs to inform, and then working backward to design analyses and outputs that are actually usable.
+My experience spans quantitative and qualitative research, data cleaning and quality assurance, dashboarding, reporting, visualization, and stakeholder communication. Across settings, I focus on translating data into decisions and building outputs that are useful to program teams, researchers, policy audiences, and leadership.
 
 ## Areas of Focus
 
-:::::::: about-focus-grid
+::::::::: about-focus-grid
 ::: focus-card
 ### Program Evaluation
 
-I care about building evaluation plans and outputs that help organizations learn, adapt, and make stronger decisions over time.
+I care about building evaluation plans, performance summaries, and reporting outputs that help organizations learn, adapt, and make stronger decisions over time.
 :::
 
 ::: focus-card
 ### Maternal and Child Health
 
-My interests include prevention, health communication, and systems-level work that supports women, families, and communities.
+My interests include prevention, health communication, surveillance, and systems-level work that supports women, families, and communities.
 :::
 
 ::: focus-card
 ### Environmental Health and Policy
 
-I am interested in how place, policy, and structural conditions shape health risk, opportunity, and access.
+I am interested in how place, policy, and structural conditions shape health risk, opportunity, and access, and how data can inform response.
 :::
 
 ::: focus-card
 ### Public Health Informatics
 
-I enjoy working with data systems, dashboards, and reporting tools that make complex information more usable.
+I enjoy working with data systems, dashboards, and reporting tools that make complex information more usable for decision-makers.
 :::
 
 ::: focus-card
 ### Equity-Centered Analytics
 
-I approach research and evaluation with attention to who benefits, who is left out, and what better design could look like.
+I approach research and evaluation with attention to disparities, population context, and who may be left out of program design or analytic interpretation.
 :::
 
 ::: focus-card
@@ -63,11 +65,11 @@ I approach research and evaluation with attention to who benefits, who is left o
 
 I am interested in how messaging, education, and preventive strategies shape health behavior, access, and long-term community outcomes.
 :::
-::::::::
+:::::::::
 
 ## What I Value in Projects
 
-I am drawn to projects that combine technical depth with practical impact. That includes dashboards that help teams act faster, evaluation frameworks that improve programs over time, and research products that make evidence easier to use in real-world settings!
+I am drawn to projects that combine technical rigor with practical impact. That includes dashboards that help teams act faster, evaluation frameworks that improve programs over time, and research products that make evidence easier to use in real-world settings.
 
-I’m especially interested in work where analysis directly informs program or policy direction, and where the goal is not just to understand a problem, but to improve how it is addressed.
-::::::::::::
+I am especially interested in work where analysis directly informs program, policy, or implementation decisions, and where the analyst’s role includes both technical execution and clear communication.
+:::::::::::::

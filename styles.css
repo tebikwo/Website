@@ -136,8 +136,8 @@ p {
 }
 
 .hero-lead {
-  font-size: 1.1rem;
-  line-height: 1.55;
+  font-size: 1.18rem;
+  line-height: 1.6;
   color: #253746;
   max-width: 52rem;
 }
@@ -176,6 +176,26 @@ p {
   flex-wrap: wrap;
   gap: 0.8rem;
   margin-top: 1.5rem;
+}
+
+.analyst-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0 0 2rem 0;
+}
+
+.analyst-pill {
+  background: var(--surface);
+  border: 1px solid rgba(217, 224, 230, 0.9);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: 1.25rem 1.35rem;
+}
+
+.analyst-pill h3 {
+  margin-top: 0.35rem;
+  color: #17324b;
 }
 
 .site-button {
@@ -256,8 +276,8 @@ p {
 
 .about-page p,
 .about-page li {
-  font-size: 1.19rem;
-  line-height: 1.72;
+  font-size: 1.14rem;
+  line-height: 1.7;
 }
 
 .about-page h2 {
@@ -266,12 +286,20 @@ p {
 
 .projects-page p,
 .projects-page li {
-  font-size: 1.17rem;
-  line-height: 1.74;
+  font-size: 1.12rem;
+  line-height: 1.72;
 }
 
 .projects-page h2 {
   font-size: 2.02rem;
+}
+
+.project-detail {
+  margin: 0.4rem 0 1rem 0;
+}
+
+.project-detail p {
+  margin-bottom: 0.7rem;
 }
 
 .proposal-grid {
@@ -296,13 +324,17 @@ p {
 
 .resume-page p,
 .resume-page li {
-  font-size: 1.22rem;
-  line-height: 1.76;
+  font-size: 1.12rem;
+  line-height: 1.72;
 }
 
 .resume-page h2 {
-  font-size: 2.12rem;
-  margin-top: 2.2rem;
+  font-size: 1.95rem;
+  margin-top: 2rem;
+}
+
+.resume-page ul {
+  margin-bottom: 1.2rem;
 }
 
 a {
@@ -329,6 +361,7 @@ iframe {
 @media (max-width: 900px) {
   .hero-grid,
   .project-grid,
+  .analyst-strip,
   .about-hero,
   .about-focus-grid,
   .proposal-grid {
