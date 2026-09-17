@@ -1,99 +1,191 @@
 ---
 title: "Resume"
+editor_options: 
+  markdown: 
+    wrap: 72
 ---
 
-<div class="resume-header">
-  <p class="eyebrow">Resume</p>
-  <h1 class="hero-name">Treasure Ebikwo</h1>
-  <p class="resume-contact">Atlanta, GA | <a href="mailto:treasure.ebikwo@gmail.com">treasure.ebikwo@gmail.com</a> | +1-317-457-0434 | <a href="https://www.linkedin.com/in/treasure-ebikwo-b088a8219">LinkedIn</a></p>
-  <p><a class="site-button" href="files/26_Ebikwo_Resume.pdf">Download PDF Resume</a></p>
-</div>
+::: resume-header
+<p class="eyebrow">
 
-<div class="resume-page">
+Resume
 
+</p>
+
+<h1 class="hero-name">
+
+Treasure Ebikwo
+
+</h1>
+
+<p class="resume-contact">
+
+Atlanta, GA \|
+<a href="mailto:treasure.ebikwo@gmail.com">treasure.ebikwo\@gmail.com</a>
+\| +1-317-457-0434 \|
+<a href="https://www.linkedin.com/in/treasure-ebikwo-b088a8219">LinkedIn</a>
+
+</p>
+
+<p><a class="site-button" href="files/26_Ebikwo_Resume.pdf">Download PDF
+Resume</a></p>
+:::
+
+::: resume-page
 ## Analyst Profile
 
-Public health analyst with experience in applied data analysis, program evaluation, data quality review, dashboard development, and stakeholder-facing reporting. Brings strength in translating public health data into clear, decision-ready outputs across research, policy, and program settings.
+Public health analyst with experience in applied data analysis, program
+evaluation, data quality review, dashboard development, and
+stakeholder-facing reporting. Brings strength in translating public
+health data into clear, decision-ready outputs across research, policy,
+and program settings.
 
 ## Education
 
-**Emory University – Rollins School of Public Health**, Atlanta, GA  
-**Master of Public Health (MPH)**, Behavioral, Health, & Education Sciences — *Expected May 2026*  
-**Data Science Certificate** — *Expected May 2026*
+**Emory University – Rollins School of Public Health**, Atlanta, GA\
+**Master of Public Health (MPH)**, Behavioral, Health, & Education
+Sciences *May 2026*\
+**Data Science Certificate** — *May 2026*
 
-**University of Kentucky**, Lexington, KY  
+**University of Kentucky**, Lexington, KY\
 **Bachelor of Arts in Health, Society and Populations** — December 2023
 
 ## Professional Experience
 
-**Data and Evaluation Consultant**  
-*Plan A*, Remote  
+**Data and Evaluation Consultant**\
+*Plan A*, Remote\
 *April 2026- June 2026 (Contract)*
 
-- Integrated and curated multi-state maternal and women’s health data from survey, administrative, programmatic, and Electronic Medical Record sources to track HPV vaccination uptake for more than 500 individuals.
-- Developed interactive dashboards in R for the Healthy Start program to visualize maternal health metrics and HPV uptake trends, supporting monitoring and decision-making across multiple states.
-- Conducted data quality assurance and validation across diverse health datasets, improving the reliability of indicators used for monitoring, evaluation, and advocacy.
+- Integrated and curated multi-state maternal and women’s health data
+  from survey, administrative, programmatic, and Electronic Medical
+  Record sources to track HPV vaccination uptake for more than 500
+  individuals.
+- Developed interactive dashboards in R for the Healthy Start program to
+  visualize maternal health metrics and HPV uptake trends, supporting
+  monitoring and decision-making across multiple states.
+- Conducted data quality assurance and validation across diverse health
+  datasets, improving the reliability of indicators used for monitoring,
+  evaluation, and advocacy.
 
-**Data and Policy Consultant**  
-*Tennessee Department of Health (TDH)*, Nashville, TN  
+**Student Evaluator (Volunteer)** *Emory PEQI — Albert Schweitzer
+Foundation*, Atlanta, GA *Jan 2026 – May 2026* - Conducted a
+mixed-methods program evaluation for the Albert Schweitzer Foundation in
+partnership with Emory's PEQI initiative, developing an evaluation plan
+and logic model to align evaluation questions with program goals. -
+Designed and administered participant surveys in Qualtrics and
+facilitated focus groups and in-depth interviews to collect quantitative
+and qualitative data. - Conducted qualitative data analysis to identify
+themes that informed recommendations delivered to program
+stakeholders. - Synthesized findings into a written evaluation report
+and presented results to program stakeholders to inform improvement
+decisions.
+
+**Data and Policy Consultant**\
+*Tennessee Department of Health (TDH)*, Nashville, TN\
 *August 2025 – December 2025*
 
-- Supported applied program evaluation and analytic consulting for state-level public health initiatives focused on environmental health and health equity.
-- Designed return-on-investment analyses and data visualizations to support funding strategy and decision-making.
-- Translated quantitative findings into dashboards, briefing materials, and actionable insights for leadership and external partners.
-- Collaborated with multidisciplinary teams to produce evaluation outputs aligned with program goals and implementation needs.
+- Supported applied program evaluation and analytic consulting for
+  state-level public health initiatives focused on environmental health
+  and health equity.
+- Designed return-on-investment analyses and data visualizations to
+  support funding strategy and decision-making.
+- Translated quantitative findings into dashboards, briefing materials,
+  and actionable insights for leadership and external partners.
+- Collaborated with multidisciplinary teams to produce evaluation
+  outputs aligned with program goals and implementation needs.
 
-**Program Management Intern – CHESS Team**  
-*Emory University*, Atlanta, GA  
+**Program Management Intern – CHESS Team**\
+*Emory University*, Atlanta, GA\
 *October 2024 – Present*
 
-- Contributed to program evaluation and implementation support for HPV prevention initiatives among women in low- and middle-income countries.
-- Managed and cleaned participant-level data for more than 1,500 records in REDCap, ensuring accuracy, completeness, version control, and cross-site data quality.
+- Contributed to program evaluation and implementation support for HPV
+  prevention initiatives among women in low- and middle-income
+  countries.
+- Managed and cleaned participant-level data for more than 1,500 records
+  in REDCap, ensuring accuracy, completeness, version control, and
+  cross-site data quality.
 - Improved data completeness by 60% by year 2 of implementation.
-- Supported continuity tracking, follow-up documentation, reporting workflows, and technical assistance.
-- Drafted grant proposals, progress reports, and stakeholder materials for program and partner audiences.
+- Supported continuity tracking, follow-up documentation, reporting
+  workflows, and technical assistance.
+- Drafted grant proposals, progress reports, and stakeholder materials
+  for program and partner audiences.
 
-**Graduate Research Assistant – CSPI Dollar Store Regulation Project**  
-*Emory University*, Atlanta, GA  
+**Graduate Research Assistant – CSPI Dollar Store Regulation Project**\
+*Emory University*, Atlanta, GA\
 *August 2024 – March 2025*
 
-- Conducted qualitative analysis through interviews and literature synthesis on food access policy and health outcomes.
-- Transcribed and coded qualitative data to identify themes relevant to equity-focused policy evaluation.
-- Supported development of policy-relevant findings, summaries, and recommendations.
+- Conducted qualitative analysis through interviews and literature
+  synthesis on food access policy and health outcomes.
+- Transcribed and coded qualitative data to identify themes relevant to
+  equity-focused policy evaluation.
+- Supported development of policy-relevant findings, summaries, and
+  recommendations.
 
-**Environmental Health Analyst**  
-*Science for Georgia*, Atlanta, GA  
+**Environmental Health Analyst**\
+*Science for Georgia*, Atlanta, GA\
 *May 2025 – August 2025*
 
-- Developed a GIS StoryMap integrating asthma prevalence, particulate matter exposure, toxic release data, and educational indicators using ArcGIS and ESRI tools.
-- Examined relationships between environmental exposures and population-level outcomes to support environmental justice and public health initiatives.
-- Translated analytic findings into public-facing narratives and visualizations.
+- Developed a GIS StoryMap integrating asthma prevalence, particulate
+  matter exposure, toxic release data, and educational indicators using
+  ArcGIS and ESRI tools.
+- Examined relationships between environmental exposures and
+  population-level outcomes to support environmental justice and public
+  health initiatives.
+- Translated analytic findings into public-facing narratives and
+  visualizations.
 
-**Program Coordination Assistant – CHANGE Team**  
-*University of Kentucky College of Nursing*, Lexington, KY  
+**Program Coordination Assistant – CHANGE Team**\
+*University of Kentucky College of Nursing*, Lexington, KY\
 *September 2023 – September 2024*
 
-- Managed and cleaned multi-site research data in REDCap for cardiovascular and behavioral health indicators.
-- Conducted quantitative analyses using statistical software to evaluate health behavior interventions.
-- Supported data documentation, regulatory compliance, and collaborative interpretation of findings for manuscripts and research outputs.
+- Managed and cleaned multi-site research data in REDCap for
+  cardiovascular and behavioral health indicators.
+- Conducted quantitative analyses using statistical software to evaluate
+  health behavior interventions.
+- Supported data documentation, regulatory compliance, and collaborative
+  interpretation of findings for manuscripts and research outputs.
 
-**SPARK Fellow, Health Equity Research Program**  
-*University of Kentucky*, Lexington, KY  
-*January 2022 – April 2023*
+**SPARK Fellow, Health Equity Research Program**\
+*University of Kentucky*, Lexington, KY\
+*January 2023 – April 2024*
 
-- Designed and led an IRB-approved independent study on illness experiences of Black women with uterine fibroids using mixed-methods analysis.
-- Developed research questions, data collection instruments, and analytic plans grounded in health equity frameworks.
-- Analyzed quantitative and qualitative data using SPSS and synthesized results into written and visual products.
+- Designed and led an IRB-approved independent study on illness
+  experiences of Black women with uterine fibroids using mixed-methods
+  analysis.
+- Developed research questions, data collection instruments, and
+  analytic plans grounded in health equity frameworks.
+- Analyzed quantitative and qualitative data using SPSS and synthesized
+  results into written and visual products.
+- Presented findings to an audience of 60-70 at the University of
+  Kentucky's CCTS Conference.
 
 ## Technical Skills
 
-**Programming & Statistical Analysis:** R, SAS, SPSS, SQL  
-**Data Management & Quality:** REDCap, Excel, Qualtrics, EPIC, EHR systems, data cleaning, validation, quality review  
-**Visualization & Reporting:** Dashboards, Power BI, Tableau, ArcGIS, ESRI StoryMaps, briefing materials  
-**Evaluation & Research Support:** Program evaluation, mixed-methods analysis, literature synthesis, logic models, IRB compliance, public health surveillance, grant and report writing  
+**Programming & Statistical Analysis:** R, SAS, SPSS, SQL\
+**Data Management & Quality:** REDCap, Excel, Qualtrics, EPIC, EHR
+systems, data cleaning, validation, quality review\
+**Visualization & Reporting:** Dashboards, Power BI, Tableau, ArcGIS,
+ESRI StoryMaps, briefing materials\
+**Evaluation & Research Support:** Program evaluation, mixed-methods
+analysis, literature synthesis, logic models, IRB compliance, public
+health surveillance, grant and report writing
+
+## Publications
+
+Karle, E. R., Cozart, D., Abu Farsakh, B., Afolayan, V., Ebikwo, T.,
+Brooks, M., & Williams, L. B. (2025). Challenges and lessons learned
+while conducting a diabetes prevention program among Black churches
+during the COVID-19 pandemic. Health Promotion Practice.
+<https://doi.org/10.1177/15248399251353516>
+
+Acknowledged for manuscript editing assistance: Gaydos, L. M., Flowers,
+L., et al. (2025). Adapting the deliberative democracy approach to LMIC
+settings: A case study in Nigeria. Frontiers in Public Health.
 
 ## Research and Professional Interests
 
-Applied data analysis for public health decision-making, program evaluation, public health surveillance, data quality and reporting systems, maternal and child health, environmental health analytics, and stakeholder-facing research support.
-
-</div>
+Applied data analysis for public health decision-making, program
+evaluation, public health surveillance, data quality and reporting
+systems, maternal and child health, environmental health analytics, and
+stakeholder-facing research support.
+:::
